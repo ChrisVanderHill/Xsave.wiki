@@ -31,5 +31,5 @@ Now here's the tutorial I promised you earlier on this page
 
 3. Paste it in the main text bar on [Xsave.org](https://www.xsave.org/) and click the Download button
 
-4. And Ding! Here's your video!
+4. And that's it your video is ready!
 
