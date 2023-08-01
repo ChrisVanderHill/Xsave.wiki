@@ -27,7 +27,7 @@ Now here's the tutorial I promised you earlier on this page
 
 1. First of all load up [Xsave](https://xsave.org/) on your internet browser of choice
 
-2. Secondly grab your desired[ [X.com](www.X.com) video link e.g [https://x.com/pagename/status/1390712299011313665]
+2. Secondly grab your desired [X.com](www.X.com) video link e.g [https://x.com/pagename/status/1390712299011313665]
 
 3. Paste it in the main text bar on [Xsave.org](https://www.xsave.org/) and click the Download button
 
