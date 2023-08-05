@@ -1,11 +1,11 @@
 Welcome to the Xsave wiki!
 <br>
 <br>
-Here I'm going to detail on how to use the [Xsave](https://www.xsave.org) website to download videos from [X.com](www.X.com) (formerly [Twitter](www.Twitter.com) ) it is really quick and quite easy.* 
+Here I'm going to detail on how to use the [XVideodownloader](https://www.Xvidedownloader.co) website to download videos from [X.com](www.X.com) (formerly [Twitter](www.Twitter.com) ) it is really quick and quite easy.* 
 
-1. Go to [Xsave](https://www.xsave.org) on Google Chrome, Edge or whatever internet browser you prefer
+1. Go to [XVideodownloader](https://www.Xvidedownloader.co) on Google Chrome, Edge or whatever internet browser you prefer
 2. Grab the video link you want from [X.com](www.X.com) or [Twitter](www.Twitter.com) for that matter
-3. Just paste it in the text bar on the [Xsave](https://www.xsave.org) home page and click download.
+3. Just paste it in the text bar on the [XVideodownloader](https://www.Xvidedownloader.co) home page and click download.
 4. That's all there is to it, you can now enjoy your video in its full-fledged glory
 <br>
 <br>
@@ -25,11 +25,11 @@ Now why did Elon Musk choose to rebrand Twitter to this rather peculiar letter X
 
 Now here's the tutorial I promised you earlier on this page
 
-1. First of all load up [Xsave](https://xsave.org/) on your internet browser of choice
+1. First of all load up [XVideodownloader](https://www.Xvidedownloader.co) on your internet browser of choice
 
 2. Secondly grab your desired [X.com](www.X.com) video link e.g [https://x.com/pagename/status/1390712299011313665]
 
-3. Paste it in the main text bar on [Xsave.org](https://www.xsave.org/) and click the Download button
+3. Paste it in the main text bar on [XVideodownloader](https://www.Xvidedownloader.co) and click the Download button
 
 4. And that's it your video is ready!
 
